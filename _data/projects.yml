@@ -1,4 +1,12 @@
 - year: 2026
+  title: "AI Pod Deployment"
+  customer: "Internal project - Development"
+  role: "AI/Infrastructure Engineer"
+  description: >
+    Design and implementation of an on-premises AI lab based on open-source solutions: Ollama and Open WebUI powered by an NVIDIA RTX PRO 6000 GPU (96 GiB RAM). The architecture integrates several MCP servers orchestrated via MCPO proxy, providing the AI assistant with tools for web search, crawling, document generation, and bidirectional CRUD management of a NetBox appliance used as a DCIM solution (devices, IPs, VLANs, VMs, circuits, etc.). Includes configurable system prompts, and a full containerized deployment pipeline on Docker Compose.
+  tags: ["Python", "Docker", "Docker Compose", "Ollama", "Open WebUI", "MCP", "MCPO", "NetBox", "Crawl4AI", "OfficeCLI", "NVIDIA CUDA", "REST APIs", "DevOps"]
+
+- year: 2026
   title: "Greenfield Disaster Recovery Data Center Design"
   customer: "Leading Defense Industry Company"
   role: "Data Center Engineer"
