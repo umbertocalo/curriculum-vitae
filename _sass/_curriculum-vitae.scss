@@ -8,6 +8,7 @@
   gap: 0.3rem 1rem;
 }
 .entry-head h3 { margin: 0; }
+.entry > .entry-head:first-child { margin-top: var(--space-2); }
 
 .entry-company {
   font-size: 1.3rem;
