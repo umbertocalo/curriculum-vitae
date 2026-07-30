@@ -3,8 +3,7 @@
   {% if p.staged and site.environment == 'prod' %}{% continue %}{% endif %}
   <div class="entry">
     <div class="entry-head">
-      <h3>{{ p.title }}</h3>
-      {% if p.staged %}<span class="tag tag-dev">DEV</span>{% endif %}
+      <h3>{{ p.title }}{% if p.staged %} <span class="tag-dev">DEV</span>{% endif %}</h3>
       <time class="meta">{{ p.year }}</time>
     </div>
     <p class="entry-sub">{{ p.customer }} — {{ p.role }}</p>
