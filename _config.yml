@@ -1,4 +1,5 @@
 title: "Umberto Calo"
+environment: dev
 url: "https://umbical.dpdns.org"
 lang: "it"
 default_accent: "blue"   # blue | orange | green | red

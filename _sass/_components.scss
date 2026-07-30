@@ -72,3 +72,16 @@
   font-family: var(--font-mono);
   font-size: 0.85rem;
 }
+
+.tag-dev {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  background: var(--red-600);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 0.2rem 0.45rem;
+  letter-spacing: 0.05em;
+  line-height: 1;
+}

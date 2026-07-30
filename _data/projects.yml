@@ -1,5 +1,6 @@
 - year: 2026
   title: "AI Pod Deployment"
+  staged: true
   customer: "Internal project - Development"
   role: "AI/Infrastructure Engineer"
   description: >
