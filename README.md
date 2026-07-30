@@ -16,13 +16,13 @@ A **minimalist and responsive** website to manage and showcase my CV in an elega
 
 - **Framework**: [Jekyll](https://jekyllrb.com/) 4.3+ (static site generator with Ruby)
 - **Language**: SCSS for styles
-- **Hosting**: [Cloudflare Pages](https://pages.cloudflare.com/) (free)
 - **PDF Generation**: Node.js (Puppeteer) to generate CV as PDF
+- **Hosting**: [Cloudflare Pages](https://pages.cloudflare.com/) (free)
 - **Domain**: [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) (free .dpdns.org domain)
 
 ### File Structure
 
-```
+```bash
 .
 ├── _config.yml              # Jekyll configuration (title, URL, theme)
 ├── _data/                   # Content in YAML format (separated from logic)
@@ -64,6 +64,7 @@ A **minimalist and responsive** website to manage and showcase my CV in an elega
 ## ⚡ Local Setup
 
 ### Requirements
+
 - Ruby ≥ 3.1
 - Node.js ≥ 16 (only if using PDF generation)
 
@@ -88,7 +89,7 @@ bundle exec jekyll serve
 All content lives in `_data/`:
 
 | File | Content |
-|------|---------|
+| ------ | --------- |
 | `profile.yml` | Name, role, bio, social links and contacts |
 | `skills.yml` | Skills grouped by category |
 | `experience.yml` | Work experience (with nested roles per company) |
@@ -141,11 +142,13 @@ Posts are listed at [**/blog/**](/blog/) with automatic permalink `/blog/:title/
 ## 🎨 Customize Theme and Color
 
 ### Dark/Light Toggle
+
 - Use the **button in the header**
 - Or press the **`d`** key on your keyboard
 - Your preference is saved in `localStorage`
 
 ### Change the accent color
+
 Edit `_config.yml`:
 
 ```yaml
@@ -163,6 +166,7 @@ jekyll build && npm run generate:pdf
 ```
 
 This command:
+
 1. Builds the static Jekyll site
 2. Generates the PDF version of the CV using Puppeteer
 3. Outputs everything to `_site/` for Cloudflare Pages to serve
@@ -186,5 +190,3 @@ Generates `assets/cv.pdf` from the `/cv/` page.
 - **Content**: © 2026 Umberto Calò
 
 ---
-
-**Made with ❤️ and the help of AI**

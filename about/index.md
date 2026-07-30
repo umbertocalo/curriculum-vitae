@@ -6,9 +6,11 @@ permalink: /about/
 
 ## The project
 
-This site started as a personal exercise to keep my CV always up-to-date, published with full control over design and content. Homepage = curriculum, plus a blog for technical notes and thoughts.
+This site started as a personal exercise to keep my CV always up-to-date and published with full control over design and content.
 
-All content lives in YAML files separated from the presentation layer: updating the CV means editing YAML, not touching HTML.
+Homepage = curriculum, plus a blog for technical notes and thoughts and a dedicated about page.
+
+All content lives in YAML/MD files separated from the presentation layer: updating the CV or adding a new post means editing YAML or Markdown, not touching HTML.
 
 ### Inspirations
 
@@ -19,7 +21,7 @@ All content lives in YAML files separated from the presentation layer: updating 
 ### Tech stack
 
 - **Jekyll 4.3** — static site generator
-- **SCSS** modular, no CSS frameworks
+- **SCSS** — modular, no CSS frameworks
 - **Cloudflare Pages** — hosting
 - **dpdns.org** — free domain
 - **Puppeteer** — PDF generation
@@ -28,9 +30,9 @@ All content lives in YAML files separated from the presentation layer: updating 
 
 Besides this site, I follow some personal and professional projects in the network automation and infrastructure space:
 
-- **On-premises AI lab** — AI platform based on Ollama and Open WebUI with NVIDIA GPU, integrated with NetBox as DCIM and MCP servers for automation
+- **On-premises AI lab** — AI platform based on Ollama and Open WebUI with NVIDIA GPU, integrated with NetBox as DCIM and MCP servers for automating day-by-day operations
 - **Meraki automation** — Developed Python scripts and tools for management and operations on the Cisco Meraki Dashboard
 - **NetDevOps platform** — Containerized environment (Docker Compose) with NetBox, Gitea, Jenkins and Traefik for infrastructure as code
-- **Network automation** — I study Python, Ansible and Terraform for automation topics, both for work and personal interest
+- **Network automation** — I enjoy studying Python, Ansible and Terraform for automation topics, both for work and personal interest
 
 Some of these projects are public on [GitHub](https://github.com/umbertocalo), others are internal or work-related.
