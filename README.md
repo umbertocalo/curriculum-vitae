@@ -33,6 +33,12 @@ A **minimalist and responsive** website to manage and showcase my CV in an elega
 │   ├── certifications.yml   # Certifications
 │   └── education.yml        # Education and training
 ├── _layouts/                # HTML templates (page layouts)
+│   ├── default.html         # Base layout
+│   ├── page.html            # Generic page layout
+│   ├── post.html            # Blog post layout
+│   └── print.html           # PDF print layout
+├── _posts/                  # Blog posts (Markdown)
+├── blog/                    # Blog listing page
 ├── _sass/                   # Modular SCSS styles
 │   ├── _variables.scss      # Color variables and accents
 │   ├── _typography.scss     # Typography styles
@@ -108,6 +114,29 @@ contact:
   github: "https://github.com/umbertocalo"
   linkedin: "https://linkedin.com/in/umbertocalo"
 ```
+
+## ✍️ Blog
+
+Blog posts live in `_posts/` as Markdown files with the naming convention `YYYY-MM-DD-title.md`.
+
+Create a new post:
+
+```bash
+touch _posts/$(date +%Y-%m-%d)-my-title.md
+```
+
+Every post needs front matter:
+
+```yaml
+---
+layout: post
+title: "My Post Title"
+date: 2026-07-30
+tags: [tag1, tag2]
+---
+```
+
+Posts are listed at [**/blog/**](/blog/) with automatic permalink `/blog/:title/`.
 
 ## 🎨 Customize Theme and Color
 
