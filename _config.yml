@@ -2,6 +2,7 @@ title: "Umberto Calo"
 url: "https://umbical.dpdns.org"
 lang: "it"
 default_accent: "blue"   # blue | orange | green | red
+permalink: /blog/:title/
 
 markdown: kramdown
 kramdown:
