@@ -8,7 +8,7 @@ A **minimalist and responsive** website to manage and showcase my CV in an elega
 
 - **Structural Idea**: inspired by [davidepucci.it](https://davidepucci.it/resume/) ([@streambinder](https://github.com/streambinder)) — homepage = curriculum
 - **Design and Color Palette**: based on [stephango.com](https://stephango.com) ([@kepano](https://github.com/kepano)) and the **Flexoki** palette (MIT License)
-- **Development**: built with the help of **Claude AI** for the web design aspects, given my limited background in this area
+- **Development**: built with the help of **AI** for the web design aspects
 
 ## 🏗️ Repository Structure
 
@@ -187,4 +187,4 @@ Generates `assets/cv.pdf` from the `/cv/` page.
 
 ---
 
-**Made with ❤️ and the help of Claude AI**
+**Made with ❤️ and the help of AI**

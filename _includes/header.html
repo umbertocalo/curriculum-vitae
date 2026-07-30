@@ -2,10 +2,11 @@
   <nav>
     <a href="{{ '/' | relative_url }}">{{ site.data.profile.name }}</a>
     <a href="{{ '/blog/' | relative_url }}">blog</a>
+    <a href="{{ '/about/' | relative_url }}">about</a>
   </nav>
   <div class="header-actions">
     {% include dev-badge.html %}
-    {% unless page.url contains '/blog' %}
+    {% unless page.url contains '/blog' or page.url contains '/about' %}
     <a href="{{ '/assets/cv.pdf' | relative_url }}" class="download-btn" id="download-cv" download="Umberto-Calo-CV.pdf">↓ pdf</a>
     {% endunless %}
     <button id="theme-toggle" class="theme-toggle" aria-label="Cambia tema">dark</button>
