@@ -3,12 +3,13 @@
   {% if p.staged and site.environment == 'prod' %}{% continue %}{% endif %}
   <div class="entry">
     <div class="entry-head">
-      <h3>{{ p.title }}{% if p.staged %} <span class="tag-dev">DEV</span>{% endif %}</h3>
+      <h3>{{ p.title }}</h3>
       <time class="meta">{{ p.year }}</time>
     </div>
     <p class="entry-sub">{{ p.customer }} — {{ p.role }}</p>
     {{ p.description | markdownify }}
     <p class="tag-list">
+      {% if p.staged %}<span class="tag tag-dev">DEV</span>{% endif %}
       {% for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}
     </p>
   </div>
