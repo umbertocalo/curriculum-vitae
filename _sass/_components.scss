@@ -53,3 +53,22 @@
 }
 .contact-line a { color: var(--text-muted); }
 .contact-line a:hover { color: var(--accent); }
+
+.post-list {
+  list-style: none;
+  padding: 0;
+}
+.post-list li {
+  margin-bottom: var(--space-2);
+}
+.post-list li a {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: 0.15rem;
+}
+
+.post-nav {
+  margin-top: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}

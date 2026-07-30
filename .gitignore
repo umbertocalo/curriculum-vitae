@@ -2,3 +2,9 @@
 .old/
 .gitignore
 .local/
+_site/
+node_modules/
+.jekyll-cache/
+.sass-cache/
+Gemfile.lock
+AGENTS.md
