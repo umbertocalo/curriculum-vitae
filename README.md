@@ -31,19 +31,23 @@ A **minimalist and responsive** website to manage and showcase my CV in an elega
 │   ├── experience.yml       # Work experience
 │   ├── projects.yml         # Personal/professional projects
 │   ├── certifications.yml   # Certifications
-│   └── education.yml        # Education and training
+│   ├── education.yml        # Education and training
+│   └── tags.yml             # Tag → color mapping (blue/orange/green/red)
 ├── _layouts/                # HTML templates (page layouts)
 │   ├── default.html         # Base layout
 │   ├── page.html            # Generic page layout
 │   ├── post.html            # Blog post layout
-│   └── print.html           # PDF print layout
+│   ├── print.html           # PDF print layout
+│   └── tag.html             # Tag archive page layout
 ├── _posts/                  # Blog posts (Markdown)
 ├── blog/                    # Blog listing page
 ├── _sass/                   # Modular SCSS styles
 │   ├── _variables.scss      # Color variables and accents
 │   ├── _typography.scss     # Typography styles
+│   ├── _tags.scss           # Colored tag modifiers
 │   └── ...other files
 ├── _includes/               # Reusable Liquid components
+├── _plugins/                # Jekyll plugins (tag archive generator)
 ├── assets/                  # Compiled CSS, images, PDF
 ├── scripts/                 # Node.js scripts (PDF generation)
 ├── .github/workflows/       # GitHub Actions automation
@@ -96,6 +100,7 @@ All content lives in `_data/`:
 | `projects.yml` | Projects, one per entry |
 | `certifications.yml` | Certifications grouped by vendor |
 | `education.yml` | Education and degrees |
+| `tags.yml` | Tag → color mapping (blue/orange/green/red) |
 
 **Note**: `description` fields support **Markdown** (use `-` for bullet points).
 
@@ -139,6 +144,11 @@ tags: [tag1, tag2]
 
 Posts are listed at [**/blog/**](/blog/) with automatic permalink `/blog/:title/`.
 
+Tags render as **colored, clickable badges**. Every tag — from posts, projects and
+skills — gets an archive page at `/blog/tag/<tag-slug>/` (generated automatically
+by `_plugins/tag_generator.rb`), listing the related posts, projects and skills.
+The archive path is configured with `tag_dir` in `_config.yml`.
+
 ## 🎨 Customize Theme and Color
 
 ### Dark/Light Toggle
@@ -156,6 +166,11 @@ default_accent: "blue"  # blue | orange | green | red
 ```
 
 **To add a new color**, add a block in `_sass/_variables.scss`.
+
+### Tag colors
+
+Tag colors are set in `_data/tags.yml` (mapping tag → `blue` | `orange` | `green` | `red`).
+Tags without an entry fall back to the neutral default style.
 
 ## 🚀 Deploy
 
