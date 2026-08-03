@@ -1,0 +1,11 @@
+.tag--blue   { background: var(--blue-600);   color: var(--flexoki-paper); }
+.tag--orange { background: var(--orange-600); color: var(--flexoki-paper); }
+.tag--green  { background: var(--green-600);  color: var(--flexoki-paper); }
+.tag--red    { background: var(--red-600);    color: var(--flexoki-paper); }
+
+[data-theme="dark"] .tag--blue   { background: var(--blue-400);   }
+[data-theme="dark"] .tag--orange { background: var(--orange-400); }
+[data-theme="dark"] .tag--green  { background: var(--green-400);  }
+[data-theme="dark"] .tag--red    { background: var(--red-400);    }
+
+a.tag:hover { filter: brightness(1.15); }

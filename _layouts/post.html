@@ -10,9 +10,7 @@ layout: default
       </time>
       {% if page.tags %}
         <span class="tag-list">
-          {% for tag in page.tags %}
-            <span class="tag">{{ tag }}</span>
-          {% endfor %}
+          {% for tag in page.tags %}{% include tag-badge.html tag=tag %}{% endfor %}
         </span>
       {% endif %}
     </p>

@@ -3,6 +3,7 @@ environment: dev
 url: "https://umbical.dpdns.org"
 lang: "it"
 default_accent: "blue"   # blue | orange | green | red
+tag_dir: /blog/tag
 permalink: /blog/:title/
 
 markdown: kramdown

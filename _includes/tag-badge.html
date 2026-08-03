@@ -1,0 +1,6 @@
+{%- assign color = site.data.tags[include.tag] | default: 'default' -%}
+{%- if site.tags[include.tag] -%}
+<a class="tag tag--{{ color }}" href="{{ include.tag | slugify | prepend: '/blog/tag/' | append: '/' | relative_url }}">{{ include.tag }}</a>
+{%- else -%}
+<span class="tag tag--{{ color }}">{{ include.tag }}</span>
+{%- endif -%}

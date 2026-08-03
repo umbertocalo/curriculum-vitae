@@ -1,0 +1,82 @@
+# Mappa tag -> colore (blue | orange | green | red | default)
+# Raggruppati per dominio: networking=blue, storage/datacenter=green,
+# cloud=orange, automation/dev=red. Tag assenti qui cadono su "default".
+
+# Networking
+Enterprise Networking: blue
+Cisco Nexus: blue
+Cisco Catalyst Center: blue
+Catalyst Center: blue
+SD-Access: blue
+Meraki SD-WAN: blue
+Cisco Meraki SD-WAN: blue
+Cisco Meraki API: blue
+Cisco Meraki Dashboard API: blue
+ThousandEyes: blue
+LAN: blue
+WAN: blue
+Routing & Switching: blue
+Wireless: blue
+Campus Networking: blue
+Cisco Enterprise: blue
+Cisco Enterprise Networking: blue
+Network Operations: blue
+Cisco ACI: blue
+Cisco Nexus Dashboard Orchestrator: blue
+
+# Data Center / Storage
+Cisco UCS: green
+Cisco MDS: green
+Fibre Channel: green
+SAN Zoning: green
+VMware: green
+VMware ESXi: green
+VMware vCenter: green
+Pure Storage: green
+Pure Storage FlashArray: green
+NetApp ONTAP: green
+HPE Alletra: green
+HPE Synergy: green
+Dell PowerEdge: green
+Dell Unity: green
+Dell PowerStore: green
+Dell VPLEX: green
+Dell VxBlock: green
+Zerto: green
+
+# Cloud
+Azure: orange
+AWS: orange
+GCP: orange
+Terraform: orange
+
+# Automation / Dev / AI
+Python: red
+Ansible: red
+Git: red
+Jenkins: red
+NetBox: red
+REST API: red
+REST APIs: red
+Docker: red
+Docker Compose: red
+Traefik: red
+Gitea: red
+GitLab: red
+DevOps: red
+NetDevOps: red
+Data Processing: red
+Visualization: red
+Ollama: red
+Open WebUI: red
+MCP: red
+MCPO: red
+Crawl4AI: red
+OfficeCLI: red
+NVIDIA CUDA: red
+
+# Post di test (per vedere tutte le varianti colore)
+test: red
+markdown: orange
+demo: green
+lorem-ipsum: blue

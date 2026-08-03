@@ -10,7 +10,7 @@
     {{ p.description | markdownify }}
     <p class="tag-list">
       {% if p.staged %}<span class="tag tag-dev">DEV</span>{% endif %}
-      {% for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+      {% for t in p.tags %}{% include tag-badge.html tag=t %}{% endfor %}
     </p>
   </div>
 {% endfor %}
