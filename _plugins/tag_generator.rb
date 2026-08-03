@@ -4,10 +4,19 @@ module Jekyll
     priority :low
 
     def generate(site)
-      return if site.tags.empty?
+      tags = site.tags.keys
+
+      (site.data['projects'] || []).each do |p|
+        (p['tags'] || []).each { |t| tags << t unless tags.include?(t) }
+      end
+      (site.data['skills'] || []).each do |g|
+        (g['items'] || []).each { |i| tags << i unless tags.include?(i) }
+      end
+
+      return if tags.empty?
 
       dir = (site.config['tag_dir'] || 'blog/tag').sub(%r{^/+}, '')
-      site.tags.each_key do |tag|
+      tags.each do |tag|
         slug = Jekyll::Utils.slugify(tag)
         site.pages << TagPage.new(site, site.source, File.join(dir, slug), tag)
       end
@@ -25,7 +34,7 @@ module Jekyll
       self.read_yaml(File.join(base, '_layouts'), 'tag.html')
 
       self.data['tag'] = tag
-      self.data['title'] = "Posts tagged \"#{tag}\""
+      self.data['title'] = tag
     end
   end
 end
