@@ -4,8 +4,8 @@
   customer: "Internal project - Development"
   role: "AI/Infrastructure Engineer"
   description: >
-    Design and implementation of an on-premises AI lab based on open-source solutions: Ollama and Open WebUI powered by an NVIDIA RTX PRO 6000 GPU (96 GiB RAM). The architecture integrates several MCP servers orchestrated via MCPO proxy, providing the AI assistant with tools for web search, crawling, document generation, and bidirectional CRUD management of a NetBox appliance used as a DCIM solution (devices, IPs, VLANs, VMs, circuits, etc.). Includes configurable system prompts, and a full containerized deployment pipeline on Docker Compose.
-  tags: ["Python", "Docker", "Docker Compose", "Ollama", "Open WebUI", "MCP", "MCPO", "NetBox", "Crawl4AI", "OfficeCLI", "NVIDIA CUDA", "REST APIs", "DevOps"]
+    Design and implementation of an on-premises AI lab built on open-source components: a local LLM runtime with a web front-end for everyday assistant use. The architecture orchestrates a set of MCP-based tool servers, giving the assistant capabilities for web search, content crawling, document generation, and bidirectional CRUD management of a NetBox appliance used as the DCIM layer (devices, IPs, VLANs, VMs, circuits, etc.). Ships with configurable system prompts and a fully containerized deployment pipeline.
+  tags: ["Python", "Docker", "Docker Compose", "Ollama", "Open WebUI", "MCP", "NetBox", "REST APIs", "DevOps"]
 
 - year: 2026
   title: "Greenfield Disaster Recovery Data Center Design"
