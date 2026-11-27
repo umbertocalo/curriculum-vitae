@@ -1,10 +1,9 @@
 - year: 2026
   title: "AI Pod Deployment"
-  staged: true
   customer: "Internal project - Development"
   role: "AI/Infrastructure Engineer"
   description: >
-    Design and implementation of an on-premises AI lab built on open-source components: a local LLM runtime with a web front-end for everyday assistant use. The architecture orchestrates a set of MCP-based tool servers, giving the assistant capabilities for web search, content crawling, document generation, and bidirectional CRUD management of a NetBox appliance used as the DCIM layer (devices, IPs, VLANs, VMs, circuits, etc.). Ships with configurable system prompts and a fully containerized deployment pipeline.
+    Design and implementation of an on-premises AI lab: a local, self-contained AI assistant that can search and read the web, generate documents, and read or write directly against the team's DCIM platform (devices, IPs, VLANs, circuits) through a standardized tool-calling layer. Fully containerized and reproducible as a single deployment.
   tags: ["Python", "Docker", "Docker Compose", "Ollama", "Open WebUI", "MCP", "NetBox", "REST APIs", "DevOps"]
 
 - year: 2026
