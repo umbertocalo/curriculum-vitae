@@ -75,6 +75,15 @@ Crawl4AI: red
 OfficeCLI: red
 NVIDIA CUDA: red
 
+# AI (skill group)
+Generative AI: red
+LLMs: red
+Claude: red
+AI on Cisco Infrastructure: red
+AI Infrastructure Design: red
+AI Automation: red
+AI Pre-Sales: red
+
 # Post di test (per vedere tutte le varianti colore)
 test: red
 markdown: orange

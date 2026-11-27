@@ -9,3 +9,6 @@
 
 - group: "Automation"
   items: ["Python", "Ansible", "Git", "Jenkins", "NetBox", "REST API", "Docker", "Docker Compose", "Traefik", "Gitea", "GitLab", "DevOps", "NetDevOps", "Data Processing", "Visualization"]
+
+- group: "AI"
+  items: ["Generative AI", "LLMs", "Claude", "AI on Cisco Infrastructure", "AI Infrastructure Design", "AI Automation", "AI Pre-Sales"]

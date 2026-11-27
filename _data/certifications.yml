@@ -1,10 +1,21 @@
+- vendor: "Anthropic"
+  focus: "Applied AI with Claude"
+  items:
+    - "Claude Certified Associate - Foundations — Nov 2026"
+
 - vendor: "Cisco"
   focus: "Enterprise Networking, Data Center, Automation and AI Infrastructure"
   items:
+    - "Cisco Data Center Nexus Dashboard Essentials — Oct 2026"
     - "Cisco Black Belt - SecureAI Factory Pre-Sales Stage 1 (Partners only) — Jul 2026"
+    - "Cisco AI Technical Practitioner — Mar 2026"
+    - "Cisco AI Business Practitioner — Feb 2026"
+    - "Cisco Understanding Cisco Network Automation Essentials — Oct 2025"
+    - "Cisco Automate AI Solutions on Cisco Infrastructure — Jul 2025"
     - "AI Solutions on Cisco Infrastructure Essential — May 2025"
     - "Cisco Black Belt - Intersight Deployment Stage 1, 2 and 3 (Partners only) — Jul 2023"
     - "Cisco Black Belt - UCS Deployment Stage 1, 2 and 3 (Partners only) — Mar 2023"
+    - "Cisco Implementing Automation for Cisco Data Center Solutions — Feb 2023"
     - "Cisco CCNP Data Center — Mar 2022"
     - "Cisco Certified Specialist - Data Center Core (DCCOR 350-601) — Mar 2022"
     - "Cisco Certified DevNet Specialist - DC Automation (DCAUTO 300-635) — Jun 2021"
@@ -18,7 +29,8 @@
     - "Microsoft Certified: Azure Fundamentals (AZ-900) — Jun 2020"
 
 - vendor: "NetApp"
-  focus: "Enterprise Storage & Data Management"
+  focus: "Enterprise Storage, Data Management & Hybrid Cloud"
   items:
+    - "NCDA, NSO-162 — NetApp Certified Data Administrator, ONTAP — Dec 2023 (recertified Oct 2026)"
+    - "NetApp Accredited Hybrid Cloud Associate — Oct 2025"
     - "NCDE, NSO-184 — NetApp Certified Storage Installation Engineer, ONTAP — Apr 2025"
-    - "NCDA, NSO-162 — NetApp Certified Data Administrator, ONTAP — Dec 2023"
